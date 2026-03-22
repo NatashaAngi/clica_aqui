@@ -1,4 +1,4 @@
-import React, { use, useState } from 'react'
+import React, { useState } from 'react'
 import './clica_aqui.css'
 import Fuck from './fuck_you.js'
 
