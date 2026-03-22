@@ -1,0 +1,6 @@
+*{background-color: rgb(23, 22, 22);}
+h1{color: blueviolet; text-align: center;margin-top:45px; text-decoration: underline;}
+
+h2{ color:white;text-align: center;margin-top:45px;}
+
+button{text-align: center; margin: auto;display: flex;justify-content: center;align-items: center; border-radius: 10px; padding: 5px;background-color: aliceblue;color:blueviolet;}
